@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T06:11:59Z",
+  "updated": "2026-12-07T03:39:13Z",
   "events": [
     {
       "id": "6ad7be062cb0ab79a02ff4b1",
@@ -20,8 +20,19 @@
       "date": "2026-12-17",
       "start": "20:00",
       "end": "22:00",
-      "partiful": "https://partiful.com/e/B8Y8J7TNfmHJs1YBAQmC",
+      "partiful": "https://partiful.com/e/VAMVmR5BqniFrZa8kFAm",
       "url": "https://www.sapphicweeklyatx.com/upcoming-events/sleigh-girl-sapphic-night-mola"
+    },
+    {
+      "id": "6b15db0b49ce7d1d8be875d2",
+      "title": "Lesbian Night at Lala’s",
+      "venue": "Lala&#39;s Little Nugget",
+      "address": "2207 Justin Lane, Austin, TX 78757",
+      "date": "2026-12-30",
+      "start": "20:00",
+      "end": "22:00",
+      "partiful": "https://partiful.com/e/9oxJgUi1oIjf5jsaUFpu",
+      "url": "https://www.sapphicweeklyatx.com/upcoming-events/lesbian-night-lalas-little-nugget-austin"
     }
   ]
 }
